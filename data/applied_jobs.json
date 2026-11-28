@@ -2106,5 +2106,53 @@
     "status": "notified_manual",
     "notified_at": "2026-11-28T04:37:11.639205",
     "reason": "Modo manual"
+  },
+  "https://ec.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-software-analista-de-soporte-tecnico-junior-ing-en-software-sistemas-o-carreras-a-fines-en-quito-652002C37EB868E361373E686DCF3405#lc=ListOffers-Score0-5": {
+    "title": "Software Analista de Soporte Técnico Junior",
+    "company": "BEAT S.A.",
+    "source": "Computrabajo Ecuador",
+    "status": "notified_manual",
+    "notified_at": "2026-11-28T20:48:39.485401",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/164664-data-engineer-ai-analytics-remote-contractor": {
+    "title": "Data Engineer, AI & Analytics (Remote - Contractor)",
+    "company": "Masabi",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-11-28T20:48:39.879567",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/164661-data-engineer-ai-analytics-ftc": {
+    "title": "Data Engineer, AI & Analytics (FTC)",
+    "company": "Masabi",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-11-28T20:48:40.269961",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/164640-subject-matter-expert-sme-matter-intelligence": {
+    "title": "Subject Matter Expert (SME) - Matter Intelligence",
+    "company": "Pear VC",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-11-28T20:48:40.707563",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/164626-director-data-ai": {
+    "title": "Director, Data & AI",
+    "company": "Palmetto Clean Technology",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-11-28T20:48:41.107393",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation": {
+    "title": "Terac: Offensive Cybersecurity Engineers: Build RL Environments for AI Evaluation",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-11-28T20:48:41.517915",
+    "reason": "Modo manual"
   }
 }
