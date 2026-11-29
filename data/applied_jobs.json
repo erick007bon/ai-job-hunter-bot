@@ -2162,5 +2162,29 @@
     "status": "notified_manual",
     "notified_at": "2026-11-29T03:35:07.155112",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/164880-manager-ccr-analytics": {
+    "title": "Manager, CCR Analytics",
+    "company": "Tala",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-11-29T21:12:07.848982",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/164861-business-intelligence-data-architect-2": {
+    "title": "Business Intelligence Data Architect",
+    "company": "Contentstack",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-11-29T21:12:08.330791",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/john-snow-labs-healthcare-data-scientist-remote-international": {
+    "title": "John Snow Labs: Healthcare Data Scientist (Remote, International)",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-11-29T21:12:08.787990",
+    "reason": "Modo manual"
   }
 }
