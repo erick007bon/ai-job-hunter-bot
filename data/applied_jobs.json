@@ -2186,5 +2186,29 @@
     "status": "notified_manual",
     "notified_at": "2026-11-29T21:12:08.787990",
     "reason": "Modo manual"
+  },
+  "https://ec.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-software-analista-de-soporte-tecnico-junior-ing-en-software-sistemas-o-carreras-a-fines-en-quito-652002C37EB868E361373E686DCF3405#lc=ListOffers-Score0-7": {
+    "title": "Software Analista de Soporte Técnico Junior",
+    "company": "BEAT S.A.",
+    "source": "Computrabajo Ecuador",
+    "status": "notified_manual",
+    "notified_at": "2026-12-01T03:39:45.335896",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/143584-power-bi-architect": {
+    "title": "Power BI Architect",
+    "company": "Tiger Analytics",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-01T03:39:45.722412",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/coupa-vp-software-engineering-quality-and-developer-experience-11981": {
+    "title": "Coupa: VP, Software Engineering, Quality and Developer Experience - 11981",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-01T03:39:46.136721",
+    "reason": "Modo manual"
   }
 }
