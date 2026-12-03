@@ -2226,5 +2226,61 @@
     "status": "notified_manual",
     "notified_at": "2026-12-02T11:39:58.443801",
     "reason": "Modo manual"
+  },
+  "https://ec.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-software-analista-de-soporte-tecnico-junior-ing-en-software-sistemas-o-carreras-a-fines-en-quito-652002C37EB868E361373E686DCF3405#lc=ListOffers-Score0-6": {
+    "title": "Software Analista de Soporte Técnico Junior",
+    "company": "BEAT S.A.",
+    "source": "Computrabajo Ecuador",
+    "status": "notified_manual",
+    "notified_at": "2026-12-03T15:43:06.693762",
+    "reason": "Modo manual"
+  },
+  "https://ec.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-experto-excel-avanzado-power-query-power-bi-y-macros-importadora-movilizacion-indispensable-en-guayaquil-F607B0FE3549D0C861373E686DCF3405#lc=ListOffers-Score3-4": {
+    "title": "Experto Excel Avanzado, Power Query, Power BI y Macros – Importadora – Movilización indispensable.",
+    "company": "Importante empresa del sector",
+    "source": "Computrabajo Ecuador",
+    "status": "notified_manual",
+    "notified_at": "2026-12-03T15:43:07.140765",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/165975-brazilian-subject-matter-expert-in-food-drink-lifestyle-culture": {
+    "title": "Brazilian Subject Matter Expert in Food & Drink (Lifestyle Culture)",
+    "company": "Welo Global",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-03T15:43:07.638672",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/165973-artemis-ai-data-rater-french-belgium": {
+    "title": "Artemis AI Data Rater - French (Belgium)",
+    "company": "Welo Global",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-03T15:43:08.050123",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/165514-customer-data-analyst": {
+    "title": "Customer Data Analyst",
+    "company": "Fieldguide",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-03T15:43:08.517277",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract": {
+    "title": "Crazy Maple Studio: AI-Assisted Story Writer (1099 Contract)",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-03T15:43:08.946511",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/veracode-ai-security-engineer": {
+    "title": "Veracode: AI Security Engineer",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-03T15:43:09.395910",
+    "reason": "Modo manual"
   }
 }
