@@ -2330,5 +2330,29 @@
     "status": "notified_manual",
     "notified_at": "2026-12-04T09:33:46.947829",
     "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-colombia": {
+    "title": "Sezzle: Junior Software Engineer (Colombia)",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-04T21:25:15.496742",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-chile": {
+    "title": "Sezzle: Junior Software Engineer (Chile)",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-04T21:25:16.146633",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/docker-contract-part-time-finance-data-analyst": {
+    "title": "Docker: [CONTRACT] Part-Time Finance Data Analyst",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-04T21:25:19.121631",
+    "reason": "Modo manual"
   }
 }
