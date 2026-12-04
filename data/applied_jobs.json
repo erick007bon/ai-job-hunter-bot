@@ -2282,5 +2282,53 @@
     "status": "notified_manual",
     "notified_at": "2026-12-03T15:43:09.395910",
     "reason": "Modo manual"
+  },
+  "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497": {
+    "title": "AI Marketer",
+    "company": "Sermo",
+    "source": "RemoteOK",
+    "status": "notified_manual",
+    "notified_at": "2026-12-04T09:33:44.329297",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/158788-ai-trainers-network-maori": {
+    "title": "AI Trainers Network - Maori",
+    "company": "Welo Global",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-04T09:33:44.827719",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/158787-ai-trainers-network-malay": {
+    "title": "AI Trainers Network - Malay",
+    "company": "Welo Global",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-04T09:33:45.337723",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/158784-ai-trainers-network-lithuanian": {
+    "title": "AI Trainers Network - Lithuanian",
+    "company": "Welo Global",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-04T09:33:45.868867",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-brazil": {
+    "title": "Sezzle: Junior Software Engineer (Brazil)",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-04T09:33:46.460813",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/sezzle-junior-software-engineer-argentina": {
+    "title": "Sezzle: Junior Software Engineer (Argentina)",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-04T09:33:46.947829",
+    "reason": "Modo manual"
   }
 }
