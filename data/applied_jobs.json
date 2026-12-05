@@ -2386,5 +2386,53 @@
     "status": "notified_manual",
     "notified_at": "2026-12-05T04:09:53.537200",
     "reason": "Modo manual"
+  },
+  "https://ec.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-administracion-de-ventas-en-quito-3EA7DAFFAAA8437961373E686DCF3405#lc=ListOffers-Score3-1": {
+    "title": "Analista de administración de ventas",
+    "company": "TECNISERVICIOS",
+    "source": "Computrabajo Ecuador",
+    "status": "notified_manual",
+    "notified_at": "2026-12-05T21:11:55.809591",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/167567-director-advanced-analytics": {
+    "title": "Director, Advanced Analytics",
+    "company": "CookUnity",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-05T21:11:56.208950",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/167556-azure-data-engineer": {
+    "title": "Azure Data Engineer",
+    "company": "Lingaro",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-05T21:11:56.742908",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/167555-azure-data-architect": {
+    "title": "Azure Data Architect",
+    "company": "Lingaro",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-05T21:11:57.141398",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/158794-ai-trainers-network-romanian": {
+    "title": "AI Trainers Network - Romanian",
+    "company": "Welo Global",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-05T21:11:57.674504",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/solvative-data-engineer-immediate-joining-needed?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+    "title": "Solvative: Data Engineer [Immediate Joining Needed]",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-05T21:11:58.471537",
+    "reason": "Modo manual"
   }
 }
