@@ -2474,5 +2474,37 @@
     "status": "notified_manual",
     "notified_at": "2026-12-06T21:09:25.291566",
     "reason": "Modo manual"
+  },
+  "https://ec.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-software-analista-de-soporte-tecnico-junior-ing-en-software-sistemas-o-carreras-a-fines-en-quito-652002C37EB868E361373E686DCF3405#lc=ListOffers-Score0-8": {
+    "title": "Software Analista de Soporte Técnico Junior",
+    "company": "BEAT S.A.",
+    "source": "Computrabajo Ecuador",
+    "status": "notified_manual",
+    "notified_at": "2026-12-08T02:51:03.016754",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/167936-machine-learning-engineer-4-2": {
+    "title": "Machine Learning Engineer 4",
+    "company": "Twilio",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-08T02:51:03.502761",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/167841-data-scientist-music-promotion-3": {
+    "title": "Data Scientist - Music Promotion",
+    "company": "Spotify",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-08T02:51:04.004081",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/167838-data-scientist-music-mission-2": {
+    "title": "Data Scientist - Music Mission",
+    "company": "Spotify",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-08T02:51:04.492493",
+    "reason": "Modo manual"
   }
 }
