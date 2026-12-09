@@ -2506,5 +2506,69 @@
     "status": "notified_manual",
     "notified_at": "2026-12-08T02:51:04.492493",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168126-azure-data-engineer-with-databricks": {
+    "title": "Azure Data Engineer with Databricks",
+    "company": "Lingaro",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-08T23:58:11.544350",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168123-azure-data-engineer-freelance": {
+    "title": "Azure Data Engineer - freelance",
+    "company": "Lingaro",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-08T23:58:12.138029",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168109-carefull-analytics-engineer": {
+    "title": "Carefull - Analytics Engineer",
+    "company": "Silver.dev",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-08T23:58:12.743813",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168059-director-data-engineering": {
+    "title": "Director, Data Engineering",
+    "company": "Everway",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-08T23:58:13.396324",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168056-data-analyst-5": {
+    "title": "Data Analyst",
+    "company": "Everway",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-08T23:58:15.178304",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/g-p-software-engineer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "G-P: Software Engineer II",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-08T23:58:16.297834",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-code-standards?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+    "title": "Affirm: Manager, Software Engineering (Code Standards)",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-08T23:58:17.407027",
+    "reason": "Modo manual"
+  },
+  "https://www.workingnomads.com/job/go/2082294/": {
+    "title": "Data Analyst (No Experience Required) - English and Italian",
+    "company": "Peroptyx",
+    "source": "WorkingNomads",
+    "status": "notified_manual",
+    "notified_at": "2026-12-08T23:58:18.087500",
+    "reason": "Modo manual"
   }
 }
