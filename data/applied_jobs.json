@@ -2570,5 +2570,69 @@
     "status": "notified_manual",
     "notified_at": "2026-12-08T23:58:18.087500",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168223-business-intelligence-manager-ii": {
+    "title": "Business Intelligence Manager II",
+    "company": "Instacart",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-10T03:59:28.265346",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168203-data-scientist-generative-ai": {
+    "title": "Data Scientist (Generative AI)",
+    "company": "Lingaro",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-10T03:59:28.659938",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168202-data-scientist-9": {
+    "title": "Data Scientist",
+    "company": "Lingaro",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-10T03:59:29.048920",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168201-data-engineer-gcp-mexico": {
+    "title": "Data Engineer GCP Mexico",
+    "company": "Lingaro",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-10T03:59:29.433796",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168200-data-architect-3": {
+    "title": "Data Architect",
+    "company": "Lingaro",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-10T03:59:29.824180",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/affirm-manager-software-engineering-marketplace-performance?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+    "title": "Affirm: Manager, Software Engineering (Marketplace Performance)",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-10T03:59:30.488657",
+    "reason": "Modo manual"
+  },
+  "https://www.workingnomads.com/job/go/2084697/": {
+    "title": "Data Analyst (No Experience Required) - Japanese and English",
+    "company": "Peroptyx",
+    "source": "WorkingNomads",
+    "status": "notified_manual",
+    "notified_at": "2026-12-10T03:59:30.872875",
+    "reason": "Modo manual"
+  },
+  "https://www.workingnomads.com/job/go/2084688/": {
+    "title": "AI Data Analyst (No Experience Required)",
+    "company": "Peroptyx",
+    "source": "WorkingNomads",
+    "status": "notified_manual",
+    "notified_at": "2026-12-10T03:59:31.268352",
+    "reason": "Modo manual"
   }
 }
