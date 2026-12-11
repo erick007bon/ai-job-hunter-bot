@@ -2634,5 +2634,37 @@
     "status": "notified_manual",
     "notified_at": "2026-12-10T03:59:31.268352",
     "reason": "Modo manual"
+  },
+  "https://ec.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-software-analista-de-soporte-tecnico-junior-ing-en-software-sistemas-o-carreras-a-fines-en-quito-652002C37EB868E361373E686DCF3405#lc=ListOffers-Score4-6": {
+    "title": "Software Analista de Soporte Técnico Junior",
+    "company": "BEAT S.A.",
+    "source": "Computrabajo Ecuador",
+    "status": "notified_manual",
+    "notified_at": "2026-12-11T06:27:50.532876",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168269-applied-researcher-scientific-ai": {
+    "title": "Applied Researcher - Scientific AI",
+    "company": "Prime Intellect",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-11T06:27:51.015261",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/level-ai-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+    "title": "Level AI: Product Security Engineer",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-11T06:27:51.851928",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/level-ai-information-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+    "title": "Level AI: Information Security Engineer",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-11T06:27:52.666057",
+    "reason": "Modo manual"
   }
 }
