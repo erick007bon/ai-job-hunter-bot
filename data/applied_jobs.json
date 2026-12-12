@@ -2666,5 +2666,37 @@
     "status": "notified_manual",
     "notified_at": "2026-12-11T06:27:52.666057",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168495-fullstack-data-scientist-freelancer": {
+    "title": "Fullstack Data Scientist - freelancer",
+    "company": "Lingaro",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-12T06:25:14.699810",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168401-forecasting-trend-analytics-director": {
+    "title": "Forecasting & Trend Analytics Director",
+    "company": "SmithRx",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-12T06:25:15.184990",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Airbnb: Engineering Manager, External Search & AI Optimization",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-12T06:25:15.996331",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Volga Partners: AI/ML Engineer - Production AI & LLM Systems (India)",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-12T06:25:16.806777",
+    "reason": "Modo manual"
   }
 }
