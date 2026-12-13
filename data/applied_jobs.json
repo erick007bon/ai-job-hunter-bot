@@ -2698,5 +2698,61 @@
     "status": "notified_manual",
     "notified_at": "2026-12-12T06:25:16.806777",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168704-applied-researcher-quantitative-finance": {
+    "title": "Applied Researcher - Quantitative Finance",
+    "company": "Prime Intellect",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-13T05:06:50.083333",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168696-applied-researcher-sovereign-ai": {
+    "title": "Applied Researcher - Sovereign AI",
+    "company": "Prime Intellect",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-13T05:06:50.507352",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168651-director-digital-analytics-experimentation-automation": {
+    "title": "Director, Digital Analytics, Experimentation, & Automation",
+    "company": "iFIT",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-13T05:06:50.929825",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168642-applied-scientist-4": {
+    "title": "Applied Scientist",
+    "company": "Upstart",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-13T05:06:51.348461",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168615-sap-data-analytics-developer": {
+    "title": "SAP Data & Analytics Developer",
+    "company": "Lingaro",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-13T05:06:51.767585",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168609-gcp-data-engineer-freelance": {
+    "title": "GCP Data Engineer - freelance",
+    "company": "Lingaro",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-13T05:06:52.192216",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/168608-gcp-data-engineer": {
+    "title": "GCP Data Engineer",
+    "company": "Lingaro",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-13T05:06:52.617450",
+    "reason": "Modo manual"
   }
 }
