@@ -2754,5 +2754,37 @@
     "status": "notified_manual",
     "notified_at": "2026-12-13T05:06:52.617450",
     "reason": "Modo manual"
+  },
+  "https://ec.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinadora-digital-junior-asistente-de-operaciones-digitales-e-ia--cumbaya-tumbaco-en-quito-051F356026BF24BD61373E686DCF3405#lc=ListOffers-Score3-1": {
+    "title": "Coordinador(a) Digital Junior / Asistente de Operaciones Digitales e IA –",
+    "company": "PUMAPUCARA S.A.",
+    "source": "Computrabajo Ecuador",
+    "status": "notified_manual",
+    "notified_at": "2026-12-14T04:13:54.009797",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/armada-field-cto-ai-factory?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Armada: Field CTO, AI Factory",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-14T04:13:54.894454",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+    "title": "Upstart: Software Engineer, Developer Platform",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-14T04:13:55.818459",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+    "title": "Upstart: Software Engineer, Delivery",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-14T04:13:56.681351",
+    "reason": "Modo manual"
   }
 }
