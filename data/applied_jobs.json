@@ -2818,5 +2818,21 @@
     "status": "notified_manual",
     "notified_at": "2026-12-15T10:39:37.389593",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/169166-research-scientist-intern": {
+    "title": "Research Scientist Intern",
+    "company": "Whiterabbit.ai",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-16T06:23:51.036099",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/169128-azure-data-architect-freelance": {
+    "title": "Azure Data Architect - freelance",
+    "company": "Lingaro",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-16T06:23:51.685111",
+    "reason": "Modo manual"
   }
 }
