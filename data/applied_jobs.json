@@ -2906,5 +2906,21 @@
     "status": "notified_manual",
     "notified_at": "2026-12-18T21:52:03.018560",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/169939-data-scientist-corporate-2": {
+    "title": "Data Scientist, Corporate",
+    "company": "YipitData",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-19T17:29:50.014035",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+    "title": "EverAI: LLM Engineer — Post-Training (Remote - Turkey)",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-19T17:29:51.143787",
+    "reason": "Modo manual"
   }
 }
