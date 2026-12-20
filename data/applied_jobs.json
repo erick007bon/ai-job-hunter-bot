@@ -2922,5 +2922,21 @@
     "status": "notified_manual",
     "notified_at": "2026-12-19T17:29:51.143787",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/170146-product-data-scientist-new-york": {
+    "title": "Product Data Scientist - New York",
+    "company": "Conveo.ai",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-20T17:38:52.112338",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/ritual-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Ritual: Machine Learning Engineer",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-20T17:38:52.986443",
+    "reason": "Modo manual"
   }
 }
