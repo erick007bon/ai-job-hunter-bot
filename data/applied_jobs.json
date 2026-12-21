@@ -2946,5 +2946,37 @@
     "status": "notified_manual",
     "notified_at": "2026-12-20T21:17:12.809709",
     "reason": "Modo manual"
+  },
+  "https://ec.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-datos-azure-databricks-jornada-completa-modalidad-presencial-en-quito-D13C8BDC54F5652561373E686DCF3405#lc=ListOffers-Score4-1": {
+    "title": "Ingeniero de Datos,  Azure Databricks",
+    "company": "Talent Management Consultora",
+    "source": "Computrabajo Ecuador",
+    "status": "notified_manual",
+    "notified_at": "2026-12-21T21:32:28.691491",
+    "reason": "Modo manual"
+  },
+  "https://ec.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinadora-digital-junior-asistente-de-operaciones-digitales-e-ia--cumbaya-tumbaco-en-quito-051F356026BF24BD61373E686DCF3405#lc=ListOffers-Score3-5": {
+    "title": "Coordinador(a) Digital Junior / Asistente de Operaciones Digitales e IA –",
+    "company": "PUMAPUCARA S.A.",
+    "source": "Computrabajo Ecuador",
+    "status": "notified_manual",
+    "notified_at": "2026-12-21T21:32:29.216352",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/170303-data-engineer-9": {
+    "title": "Data Engineer",
+    "company": "Solace",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-21T21:32:29.744055",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/descript-software-engineer-product?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Descript: Software Engineer, Product",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-21T21:32:30.582379",
+    "reason": "Modo manual"
   }
 }
