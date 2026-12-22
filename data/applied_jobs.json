@@ -2978,5 +2978,13 @@
     "status": "notified_manual",
     "notified_at": "2026-12-21T21:32:30.582379",
     "reason": "Modo manual"
+  },
+  "https://ec.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-datos-azure-databricks-jornada-completa-modalidad-presencial-en-quito-D13C8BDC54F5652561373E686DCF3405#lc=ListOffers-Score4-0": {
+    "title": "Ingeniero de Datos,  Azure Databricks",
+    "company": "Talent Management Consultora",
+    "source": "Computrabajo Ecuador",
+    "status": "notified_manual",
+    "notified_at": "2026-12-22T03:43:57.073390",
+    "reason": "Modo manual"
   }
 }
