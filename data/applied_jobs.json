@@ -3010,5 +3010,37 @@
     "status": "notified_manual",
     "notified_at": "2026-12-23T03:10:54.685769",
     "reason": "Modo manual"
+  },
+  "https://ec.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-en-automatizacion-con-inteligencia-artificial-en-san-miguel-de-los-bancos-B3E54FCC8C278F7861373E686DCF3405#lc=ListOffers-Score3-6": {
+    "title": "Especialista en Automatización con Inteligencia Artificial",
+    "company": "IMPORTADORA PESANTEZ",
+    "source": "Computrabajo Ecuador",
+    "status": "notified_manual",
+    "notified_at": "2026-12-23T19:30:17.158919",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/170839-machine-learning-engineer-phd-intern": {
+    "title": "Machine Learning Engineer, PhD Intern",
+    "company": "Instacart",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-23T19:30:17.691282",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/170710-data-analytics-revenue-reporting-specialist-2": {
+    "title": "Data Analytics & Revenue Reporting Specialist",
+    "company": "LevelUp",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-23T19:30:18.160531",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/170600-customer-insights-data-analyst-permanent-work-from-home": {
+    "title": "Customer Insights Data Analyst (Permanent work from home)",
+    "company": "Lightspeed Commerce",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-23T19:30:18.601528",
+    "reason": "Modo manual"
   }
 }
