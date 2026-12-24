@@ -3066,5 +3066,29 @@
     "status": "notified_manual",
     "notified_at": "2026-12-24T03:03:41.167932",
     "reason": "Modo manual"
+  },
+  "https://ec.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-especialista-en-automatizacion-con-inteligencia-artificial-en-san-miguel-de-los-bancos-B3E54FCC8C278F7861373E686DCF3405#lc=ListOffers-Score3-8": {
+    "title": "Especialista en Automatización con Inteligencia Artificial",
+    "company": "IMPORTADORA PESANTEZ",
+    "source": "Computrabajo Ecuador",
+    "status": "notified_manual",
+    "notified_at": "2026-12-24T19:26:49.651729",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/171061-ai-scientist": {
+    "title": "AI Scientist",
+    "company": "Proxima",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-24T19:26:50.188839",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/trm-labs-software-engineer-marketing-ai-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+    "title": "TRM Labs: Software Engineer, Marketing AI & Automation",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-24T19:26:51.101382",
+    "reason": "Modo manual"
   }
 }
