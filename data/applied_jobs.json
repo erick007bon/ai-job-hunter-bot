@@ -3042,5 +3042,29 @@
     "status": "notified_manual",
     "notified_at": "2026-12-23T19:30:18.601528",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/170926-manager-customer-analytics-sales-marketing": {
+    "title": "Manager, Customer Analytics (Sales & Marketing)",
+    "company": "Jobber",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-24T03:03:39.866658",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/170906-director-data-analytics": {
+    "title": "Director, Data & Analytics",
+    "company": "iFIT",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-24T03:03:40.515729",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/170902-206840-data-architect-snr": {
+    "title": "206840 - Data Architect-Snr",
+    "company": "Orion Innovation",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-24T03:03:41.167932",
+    "reason": "Modo manual"
   }
 }
