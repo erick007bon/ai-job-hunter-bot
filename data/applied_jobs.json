@@ -3090,5 +3090,13 @@
     "status": "notified_manual",
     "notified_at": "2026-12-24T19:26:51.101382",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/171284-applied-scientist-intern-3": {
+    "title": "Applied Scientist Intern",
+    "company": "Upstart",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-25T02:56:25.648911",
+    "reason": "Modo manual"
   }
 }
