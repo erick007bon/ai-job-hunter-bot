@@ -3098,5 +3098,29 @@
     "status": "notified_manual",
     "notified_at": "2026-12-25T02:56:25.648911",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/171382-ai-ml-data-scientist": {
+    "title": "AI/ML Data Scientist",
+    "company": "MKS2 Technologies",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-25T19:14:29.642078",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/oscilar-engineering-manager-ai-agents-agent-platform-llms-evals?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs": {
+    "title": "Oscilar: Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-25T19:14:30.477582",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+    "title": "Reddit: Machine Learning Platform Engineer",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-25T19:14:31.311378",
+    "reason": "Modo manual"
   }
 }
