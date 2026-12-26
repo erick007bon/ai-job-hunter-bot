@@ -3122,5 +3122,13 @@
     "status": "notified_manual",
     "notified_at": "2026-12-25T19:14:31.311378",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/171652-data-analyst-6": {
+    "title": "Data Analyst",
+    "company": "MKS2 Technologies",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-26T02:48:59.050172",
+    "reason": "Modo manual"
   }
 }
