@@ -3178,5 +3178,21 @@
     "status": "notified_manual",
     "notified_at": "2026-12-26T21:38:37.768755",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/172069-manager-client-analytics-partnerships-2": {
+    "title": "Manager, Client Analytics Partnerships",
+    "company": "StackAdapt",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-27T18:23:47.501087",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/172010-machine-learning-phd-intern-economics": {
+    "title": "Machine Learning PhD Intern, Economics",
+    "company": "Instacart",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-27T18:23:47.992943",
+    "reason": "Modo manual"
   }
 }
