@@ -3194,5 +3194,21 @@
     "status": "notified_manual",
     "notified_at": "2026-12-27T18:23:47.992943",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/172490-machine-learning-engineer-l2": {
+    "title": "Machine Learning Engineer L2",
+    "company": "Twilio",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-28T23:15:17.824083",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/172392-director-credit-risk-analytics-2": {
+    "title": "Director, Credit Risk Analytics",
+    "company": "Prosper",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-28T23:15:18.346670",
+    "reason": "Modo manual"
   }
 }
