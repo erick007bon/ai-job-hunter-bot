@@ -3210,5 +3210,45 @@
     "status": "notified_manual",
     "notified_at": "2026-12-28T23:15:18.346670",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/172999-data-engineer-ai-analytics-remote-contractor-2": {
+    "title": "Data Engineer, AI & Analytics (Remote - Contractor)",
+    "company": "Masabi",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-29T20:40:20.580103",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/172995-data-engineer-ai-analytics-ftc-2": {
+    "title": "Data Engineer, AI & Analytics (FTC)",
+    "company": "Masabi",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-29T20:40:21.218629",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/172975-data-scientist-enterprise-analytics": {
+    "title": "Data Scientist, Enterprise Analytics",
+    "company": "GitLab",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-29T20:40:21.817024",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/172948-data-engineer": {
+    "title": "Data Engineer",
+    "company": "Oddball",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-29T20:40:22.425249",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/172902-manager-machine-learning-engineering-checkout": {
+    "title": "Manager, Machine Learning Engineering, Checkout",
+    "company": "Affirm",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-29T20:40:23.040129",
+    "reason": "Modo manual"
   }
 }
