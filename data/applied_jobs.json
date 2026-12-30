@@ -3250,5 +3250,29 @@
     "status": "notified_manual",
     "notified_at": "2026-12-29T20:40:23.040129",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/173452-data-engineer-2": {
+    "title": "Data Engineer",
+    "company": "WIN Home Inspection",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-30T20:07:09.908051",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/173343-business-intelligence-data-architect": {
+    "title": "Business Intelligence Data Architect",
+    "company": "Contentstack",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-30T20:07:10.526730",
+    "reason": "Modo manual"
+  },
+  "https://weworkremotely.com/remote-jobs/crowdstrike-forward-deployed-sales-engineer-corporate-ai-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs": {
+    "title": "CrowdStrike: Forward Deployed Sales Engineer, Corporate - AI (Remote)",
+    "company": "Ver en enlace",
+    "source": "WeWorkRemotely",
+    "status": "notified_manual",
+    "notified_at": "2026-12-30T20:07:11.204107",
+    "reason": "Modo manual"
   }
 }
