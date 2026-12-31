@@ -3274,5 +3274,13 @@
     "status": "notified_manual",
     "notified_at": "2026-12-30T20:07:11.204107",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/173616-data-engineer-3": {
+    "title": "Data Engineer",
+    "company": "MKS2 Technologies",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2026-12-31T03:29:53.829694",
+    "reason": "Modo manual"
   }
 }
