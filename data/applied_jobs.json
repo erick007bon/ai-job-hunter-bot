@@ -3298,5 +3298,29 @@
     "status": "notified_manual",
     "notified_at": "2027-01-01T03:37:38.428706",
     "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/174303-applied-scientist-ii-advertiser-optimization-2": {
+    "title": "Applied Scientist II - Advertiser Optimization",
+    "company": "Instacart",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2027-01-01T20:43:22.138637",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/174267-summer-internship-business-intelligence-data-analytics": {
+    "title": "Summer Internship: Business Intelligence & Data Analytics",
+    "company": "Cologix, Inc.",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2027-01-01T20:43:22.676807",
+    "reason": "Modo manual"
+  },
+  "https://jobicy.com/jobs/174123-analytics-manager-full-stack": {
+    "title": "Analytics Manager, Full Stack",
+    "company": "Affirm",
+    "source": "Jobicy",
+    "status": "notified_manual",
+    "notified_at": "2027-01-01T20:43:23.320138",
+    "reason": "Modo manual"
   }
 }
